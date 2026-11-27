@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: ASP.NET MVC Practices Session Material
 categories: []

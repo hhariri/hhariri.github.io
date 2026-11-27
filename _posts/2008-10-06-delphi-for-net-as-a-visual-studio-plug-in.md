@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Delphi for .NET as a Visual Studio Plug-in
 categories: []

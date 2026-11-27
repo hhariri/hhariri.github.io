@@ -1,9 +1,8 @@
 title:            Hadi Hariri
-description:      Hadi Hariri Blog
+description:      "Hadi Hariri's writing: opinions from thirty-odd years in software, on how companies are run and what AI is changing about work."
 # Your site's domain goes here. Leave localhost server or blank when working locally.
 baseurl:          https://hadihariri.com
 url:              https://hadihariri.com
-disqus_shortname: hadihariri
 
 images:           https://hadihariri.com/images
 logo:             https://hadihariri.com/images/bio.png
@@ -11,7 +10,6 @@ logo:             https://hadihariri.com/images/bio.png
 owner:
   name:           Hadi Hariri
   avatar:         bio.png
-  bio:            "Never believed in elevator pitches"
   email:          mail@hadihariri.com
   # Social networking links are used in author-bio sidebar. Update and remove as you like.
   twitter:        hhariri
@@ -20,7 +18,8 @@ owner:
   # For Google Authorship https://plus.google.com/authorship
 
 # Analytics and webmaster tools stuff goes here
-google_analytics: UA-381926-1
+# GA4 measurement ID (G-XXXXXXX). Leave empty to switch analytics and the cookie banner off.
+google_analytics: "G-22Q4VWJ1CV"
 google_verify:      
 # https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
 bing_verify:        
@@ -63,4 +62,20 @@ kramdown:
     coderay_css: class
 
 include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "Gruntfile.js", "package.json", "node_modules"]
+exclude: ["README.md", "LICENSE", "Gemfile", "Gemfile.lock", "serve.sh", ".jekyll-metadata", ".jshintrc", "lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "Gruntfile.js", "package.json", "node_modules", "vendor", ".bundle"]
+
+# Writing: new posts live in writing/_posts/ (main place to write).
+# Everything in _posts/ is the 2005-2022 archive. URLs stay the same for both.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      archived: true
+  - scope:
+      path: "writing"
+      type: posts
+    values:
+      layout: post
+      archived: false

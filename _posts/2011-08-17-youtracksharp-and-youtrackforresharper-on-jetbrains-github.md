@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: YouTrackSharp and YouTrackForReSharper on JetBrains GitHub
 categories:

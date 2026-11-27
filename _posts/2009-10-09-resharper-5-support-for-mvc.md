@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Resharper 5 support for MVC
 categories: []

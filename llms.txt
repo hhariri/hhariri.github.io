@@ -1,0 +1,23 @@
+---
+layout: null
+sitemap: false
+---
+# Hadi Hariri
+
+> {{ site.description }}
+
+Hadi Hariri writes about leading and running organisations that build software. He spent nearly 17 years at JetBrains, from developer advocate to SVP of Operations, and has spoken at conferences for over 25 years.
+
+## Main pages
+
+- [Writing]({{ site.url }}/): current writing on leadership, operations, and AI in software organisations
+- [About]({{ site.url }}/about/): background, speaking, and where to find Hadi online
+- [Talks and courses]({{ site.url }}/talks/): conference talks, video courses, and a book on public speaking
+
+## Writing
+{% assign writing = site.posts | where_exp: "p", "p.archived != true" %}{% for post in writing %}
+- [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description }}{% endfor %}
+
+## Optional
+
+- [Blog archive, 2005 to 2022]({{ site.url }}/posts/): older posts, mostly on software development and tools

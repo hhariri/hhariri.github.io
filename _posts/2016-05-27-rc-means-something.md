@@ -31,7 +31,6 @@ Then what exactly is the turmoil about?
 
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/FransBouma">@FransBouma</a> We used acronyms like Beta, RC, RTM with honour, with pride, with commitment. <br><br>Today, they’re used as a punch line on Twitter.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/689724407493873664">January 20, 2016</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 <br/>

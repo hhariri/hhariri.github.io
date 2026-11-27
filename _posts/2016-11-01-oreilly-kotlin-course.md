@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: O'Reilly Kotlin Course
 status: published

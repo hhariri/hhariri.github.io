@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Acronis TrueImage
 categories: []

@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: TechDays Belgium and The Netherlands
 categories:

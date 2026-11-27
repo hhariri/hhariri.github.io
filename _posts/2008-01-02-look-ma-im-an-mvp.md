@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Look Ma! I'm an MVP
 categories: []

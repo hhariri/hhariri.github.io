@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: We are coming to Stockholm!
 categories: []

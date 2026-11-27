@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Interview with Scott Bellware on RoR
 categories: []

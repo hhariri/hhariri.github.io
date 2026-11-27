@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Visual Studio will ship with jQuery
 categories: []

@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: More on what's coming in .NET 4.0
 categories: []

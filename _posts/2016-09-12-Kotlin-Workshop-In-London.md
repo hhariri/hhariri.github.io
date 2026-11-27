@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Kotlin Workshop at GOTO London
 status: published

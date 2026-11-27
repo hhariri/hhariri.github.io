@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: ASP.NET MVC and jQuery @ BASTA! Italia
 categories: []

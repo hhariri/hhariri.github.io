@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Design Principles event next month in Belgium
 categories: []

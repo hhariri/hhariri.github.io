@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Did you just take a dump on standard versioning practices?
 categories:

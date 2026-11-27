@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Visual Studio 2008 Released
 categories: []

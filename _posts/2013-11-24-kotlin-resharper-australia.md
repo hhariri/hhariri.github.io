@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Kotlin and ReSharper in Australia
 categories:

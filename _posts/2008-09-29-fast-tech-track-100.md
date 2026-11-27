@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Fast Tech Track 100
 categories: []

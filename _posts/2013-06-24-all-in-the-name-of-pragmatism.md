@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: All in the name of Pragmatism
 categories:

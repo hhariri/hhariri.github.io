@@ -1,9 +1,5 @@
-source 'https://rubygems.org'
+source "https://rubygems.org"
 
-gem 'jekyll'
-gem 'kramdown'
-gem 'coderay'
-gem 'rake'
-gem 'thor'
-gem 'activesupport'
-gem 'stringex'
+# Same versions GitHub Pages uses, so a local preview matches the live site.
+gem "github-pages", group: :jekyll_plugins
+gem "webrick"

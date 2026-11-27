@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Speaking at Basta Spring Edition
 categories: []

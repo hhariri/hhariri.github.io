@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Agile 2011 Conference – Salt Lake City
 categories:

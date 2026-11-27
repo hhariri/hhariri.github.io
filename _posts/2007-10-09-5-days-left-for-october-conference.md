@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: 5 days left for October Conference
 categories: []

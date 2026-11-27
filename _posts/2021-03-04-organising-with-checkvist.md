@@ -9,7 +9,7 @@ comments: true
 
 I'm a big fan of [Checkvist](https://checkvist.com) and today in response to my [praise on Twitter](https://twitter.com/hhariri/status/1367385436931383297), [Dan](https://twitter.com/tastapod) asked a few questions around it:
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Ok you realise I&#39;m going to be nagging you all day now?<br>- One list or multiple lists?<br>- All projects in one list?<br>- How do you organise your tasks?<br>- How do you use tags?<br>- Will you shut up and take my money?</p>&mdash; Daniel Terhorst-North (@tastapod) <a href="https://twitter.com/tastapod/status/1367407589496139776?ref_src=twsrc%5Etfw">March 4, 2021</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Ok you realise I&#39;m going to be nagging you all day now?<br>- One list or multiple lists?<br>- All projects in one list?<br>- How do you organise your tasks?<br>- How do you use tags?<br>- Will you shut up and take my money?</p>&mdash; Daniel Terhorst-North (@tastapod) <a href="https://twitter.com/tastapod/status/1367407589496139776?ref_src=twsrc%5Etfw">March 4, 2021</a></blockquote>
 
 <br/>
 <br/>

@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Build Notification Tool, Visual Studio 2008 Fails
 categories: []

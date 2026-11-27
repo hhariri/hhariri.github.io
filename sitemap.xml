@@ -1,21 +1,22 @@
 ---
-layout: nil
+layout: null
+sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>{{ site.baseurl }}</loc>
-    </url>
-    
-    {% for page in site.pages %}
-    <url>
-        <loc>{{ site.baseurl }}{{ page.url }}</loc>
-    </url>
-    {% endfor %}
-
-    {% for post in site.posts %}
-    <url>
-        <loc>{{ site.baseurl }}{{ post.url }}</loc>
-    </url>
-    {% endfor %}
+  <url>
+    <loc>{{ site.url }}/</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+  </url>
+  {%- for page in site.pages %}{% unless page.sitemap == false or page.robots contains 'noindex' or page.layout == 'redirect' or page.url == '/' or page.url contains '.xml' or page.url contains '.txt' or page.url contains '/assets/' %}
+  <url>
+    <loc>{{ site.url }}{{ page.url | replace: 'index.html', '' }}</loc>
+  </url>
+  {%- endunless %}{% endfor %}
+  {%- for post in site.posts %}{% unless post.robots contains 'noindex' %}
+  <url>
+    <loc>{{ site.url }}{{ post.url }}</loc>
+    <lastmod>{% if post.last_modified_at %}{{ post.last_modified_at | date_to_xmlschema }}{% else %}{{ post.date | date_to_xmlschema }}{% endif %}</lastmod>
+  </url>
+  {%- endunless %}{% endfor %}
 </urlset>

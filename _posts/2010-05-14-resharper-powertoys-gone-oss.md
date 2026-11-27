@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: ReSharper PowerToys gone OSS
 categories: []

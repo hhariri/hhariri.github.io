@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: 'Preventing Outlook marking days with appointments as Bold: A Doh! Moment'
 categories: []

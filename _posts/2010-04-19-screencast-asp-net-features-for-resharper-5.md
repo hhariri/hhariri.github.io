@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: 'Screencast: ASP.NET Features for ReSharper 5'
 categories: []

@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Crazy Monologue in the shower….
 categories:

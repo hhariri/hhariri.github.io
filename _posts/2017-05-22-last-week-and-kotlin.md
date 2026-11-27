@@ -15,7 +15,7 @@ Last week was a very exciting week for Kotlin. To begin with, [Google announced]
 I was fortunate enough to take part in the event 
 and gave a short talk on Kotlin alongside [Andrey](https://twitter.com/abreslav). If you've still haven't played with Kotlin and would like to know some of the benefits it offers, this talk might help convince you. If it doesn't, well [9:24](https://www.youtube.com/watch?v=X1RVYt2QKQE&t=564s)*. I'll keep trying!
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/X1RVYt2QKQE" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/X1RVYt2QKQE" frameborder="0" allowfullscreen></iframe>
  
 
 <br/>

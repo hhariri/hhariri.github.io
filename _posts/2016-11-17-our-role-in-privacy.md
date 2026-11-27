@@ -14,7 +14,6 @@ It's a topic that I've been interested in for some time now and something I cove
 I think it's fantastic that we're having conversations around Privacy, but I'm also very much concerned that it seems we're giving up the fight. During one of they keynotes, the following was said
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">“The baby is out of the bath water. The data has already been mined.”—<a href="https://twitter.com/codepo8">@codepo8</a><br><br>Not sure how I can disagree w this any more strongly <a href="https://twitter.com/hashtag/oredev?src=hash">#oredev</a></p>&mdash; Aral Balkan (@aral) <a href="https://twitter.com/aral/status/797005817199337472">November 11, 2016</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 If that is in fact the message, that our battle with privacy is over, then I have to say I strongly disagree. 
 
@@ -43,7 +42,6 @@ showed in her excellent talk on [Privacy, a relic of the past](https://vimeo.com
 
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">&quot;If you have children, don&#39;t put their information online because we don&#39;t know what the world is going to look like in 15 years&quot; <a href="https://twitter.com/ncilla">@ncilla</a></p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/797499107556421632">November 12, 2016</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 <br/>

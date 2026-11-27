@@ -1,0 +1,28 @@
+{%- assign writing = site.posts | where_exp: "p", "p.archived != true" %}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Blog",
+ "@id": "{{ site.url }}/#blog",
+ "url": "{{ site.url }}/",
+ "name": "Writing by Hadi Hariri",
+ "description": {{ page.description | jsonify }},
+ "inLanguage": "en",
+ "author": {
+  "@type": "Person",
+  "@id": "{{ site.url }}/#person",
+  "name": "Hadi Hariri",
+  "url": "{{ site.url }}/"
+ },
+ "blogPost": [
+  {%- for post in writing %}
+  {
+   "@type": "BlogPosting",
+   "headline": {{ post.title | jsonify }},
+   "url": "{{ site.url }}{{ post.url }}",
+   "datePublished": "{{ post.date | date_to_xmlschema }}"
+  }{% unless forloop.last %},{% endunless %}
+  {%- endfor %}
+ ]
+}
+</script>

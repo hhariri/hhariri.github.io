@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: List my controllers for me…
 categories: []

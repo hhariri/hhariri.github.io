@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Second Part of ASP.NET MVC Alt.NET Hispano Talk available
 categories: []

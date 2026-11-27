@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Localizing your Applications with ReSharper 5
 categories: []

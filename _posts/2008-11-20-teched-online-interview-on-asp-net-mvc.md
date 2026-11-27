@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: TechEd Online Interview on ASP.NET MVC
 categories: []

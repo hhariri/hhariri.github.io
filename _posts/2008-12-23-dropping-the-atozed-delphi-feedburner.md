@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Dropping the Atozed (Delphi) Feedburner
 categories: []

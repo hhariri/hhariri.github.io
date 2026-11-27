@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Few days left for Early Bird for Architecture Days
 categories: []

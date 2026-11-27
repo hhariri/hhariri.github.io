@@ -63,7 +63,6 @@ As Josh Pigford recently pointed out (recommend you read the entire thread):
 <br/>
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">“You know, free is always better than paid.”<br><br>I actually know the exact opposite to be true.</p>&mdash; Josh Pigford (@Shpigford) <a href="https://twitter.com/Shpigford/status/884415581520359425">July 10, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 <br/>

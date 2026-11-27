@@ -11,7 +11,7 @@ I tweeted something about Git. Do I regret it? A little bit. Why? Because it had
 <br/>
 <br/>
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Git is not a success story. Git is a failure as a system with a crap user experience that forces you to learn more about the tool you&#39;re using that about getting your work done.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/1314178925610885120?ref_src=twsrc%5Etfw">October 8, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Git is not a success story. Git is a failure as a system with a crap user experience that forces you to learn more about the tool you&#39;re using that about getting your work done.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/1314178925610885120?ref_src=twsrc%5Etfw">October 8, 2020</a></blockquote>
 <br/>
 <br/>
 
@@ -96,7 +96,7 @@ tweet
 <br/>
 <br/>
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">The UI affects the UX but the UX isn&#39;t just about the UI. Putting nicer lipstick on a pig is still a pig.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/1314523004655874048?ref_src=twsrc%5Etfw">October 9, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">The UI affects the UX but the UX isn&#39;t just about the UI. Putting nicer lipstick on a pig is still a pig.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/1314523004655874048?ref_src=twsrc%5Etfw">October 9, 2020</a></blockquote>
 
 ### Git is just a folder, and branches are just pointers.
 

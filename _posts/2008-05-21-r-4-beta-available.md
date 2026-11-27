@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: R# 4 beta available
 categories: []

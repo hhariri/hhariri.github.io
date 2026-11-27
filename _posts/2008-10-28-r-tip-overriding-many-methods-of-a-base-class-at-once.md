@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: 'R# Tip: Overriding many methods of a base class at once'
 categories: []

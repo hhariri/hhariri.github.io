@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Virtual Alt.Net Hispano ASP.NET MVC Meeting
 categories: []

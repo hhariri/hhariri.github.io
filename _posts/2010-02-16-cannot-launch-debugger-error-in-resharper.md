@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Cannot Launch Debugger error in ReSharper
 categories: []

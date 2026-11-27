@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Removing old feed
 categories: []

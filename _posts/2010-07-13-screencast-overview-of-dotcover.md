@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: 'Screencast: Overview of dotCover'
 categories: []

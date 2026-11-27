@@ -18,7 +18,7 @@ Of course, not being forced into using a specific pattern also has its downsides
 I recently asked the same question on Twitter
 <br/>
 <br/>
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">If you&#39;re using Ktor for server-side, how do you organise your routes? If other, please feel free to reply below. Also RT appreciated.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/1243493271105667072?ref_src=twsrc%5Etfw">March 27, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">If you&#39;re using Ktor for server-side, how do you organise your routes? If other, please feel free to reply below. Also RT appreciated.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/1243493271105667072?ref_src=twsrc%5Etfw">March 27, 2020</a></blockquote>
 
 <br/>
 and the results were somewhat surprising - didn't expect 25.3% of folks to put them all into a single routing function. For anything beyond a simple application

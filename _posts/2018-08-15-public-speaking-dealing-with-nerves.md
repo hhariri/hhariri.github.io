@@ -93,7 +93,6 @@ telling a story, that while amusing had nothing to do with the actual topic.
 Recently I tweeted about being nervous when giving talks, which has now led to these series of blog posts. 
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">I&#39;ve been giving talks for around 2 decades now. Still before every single talk I get nervous and it takes me a few minutes to settle in. It&#39;s OK to be nervous. It shouldn&#39;t stop you from giving talks if you enjoy doing it.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/1028984915214389248?ref_src=twsrc%5Etfw">August 13, 2018</a></blockquote>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 One of the replies pointed [to a talk by Simon Sinek](https://www.youtube.com/watch?v=dqrZ3GDVf9s) about how he channels his nerves and perceives them as excitement. To be honest I've never thought about it that way, but I also admit that I'm pretty much always excited about giving a talk so maybe it does make some sense. 
 

@@ -55,7 +55,6 @@ Be honest. If you don't know the answer, just say you don't. Don't try and inven
 <br/>
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">&quot;Trumping a question&quot; - when you&#39;re not sure of the question, let alone the answer, you respond with how awesome you are as a person and how everyone likes you</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/1017671493147353088?ref_src=twsrc%5Etfw">July 13, 2018</a></blockquote>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 <br/>Yes. That's a joke. 

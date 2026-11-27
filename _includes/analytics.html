@@ -1,0 +1,46 @@
+{%- if site.google_analytics != "" and site.google_analytics %}
+<div class="consent" id="consent" role="dialog" aria-label="Cookies" hidden>
+  <p>This site uses Google Analytics to see which pages get read. It sets cookies, so it only runs if you say yes. <a href="/legal/#cookies">More about cookies</a></p>
+  <div class="consent-actions">
+    <button type="button" class="btn" data-consent="granted">Accept</button>
+    <button type="button" class="btn" data-consent="denied">Reject</button>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY = "analytics-consent", ID = {{ site.google_analytics | jsonify }};
+  var box = document.getElementById("consent");
+  function get(){ try { return localStorage.getItem(KEY); } catch(e) { return null; } }
+  function set(v){ try { localStorage.setItem(KEY, v); } catch(e) {} }
+  function load(){
+    if (window.__gaLoaded) return; window.__gaLoaded = true;
+    var s = document.createElement("script"); s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ dataLayer.push(arguments); };
+    gtag("js", new Date()); gtag("config", ID);
+  }
+  function clearCookies(){
+    var host = location.hostname.replace(/^www\./, "");
+    document.cookie.split(";").forEach(function(c){
+      var n = c.split("=")[0].trim();
+      if (/^_ga/.test(n)) ["", "; domain=" + location.hostname, "; domain=." + host].forEach(function(d){
+        document.cookie = n + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
+      });
+    });
+  }
+  box.addEventListener("click", function(e){
+    var v = e.target.getAttribute("data-consent"); if (!v) return;
+    set(v); box.hidden = true;
+    if (v === "granted") load();
+    else { clearCookies(); if (window.__gaLoaded) location.reload(); }
+  });
+  document.addEventListener("click", function(e){
+    if (e.target.closest && e.target.closest("[data-cookie-settings]")) { e.preventDefault(); box.hidden = false; }
+  });
+  var c = get();
+  if (c === "granted") load(); else if (c !== "denied") box.hidden = false;
+})();
+</script>
+{%- endif %}

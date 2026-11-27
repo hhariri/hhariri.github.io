@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Getting Started with Kara
 categories:

@@ -9,7 +9,6 @@ comments: true
 Came across this tweet today from Lars Vogel
 
 <blockquote class="twitter-tweet" lang="en"><p lang="en" dir="ltr">Anyone interested in contributing the IntellliJ keybindings to Eclipse? Will make adaption easier for IntelliJ users <a href="https://t.co/xo5Ww5Tt5w">https://t.co/xo5Ww5Tt5w</a></p>&mdash; Lars Vogel (@vogella) <a href="https://twitter.com/vogella/status/608671509335392257">June 10, 2015</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <br/>
 

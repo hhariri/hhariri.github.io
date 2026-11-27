@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: and there's no opting out...
 categories: []

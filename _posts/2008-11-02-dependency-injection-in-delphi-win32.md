@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Dependency Injection in Delphi Win32
 categories: []

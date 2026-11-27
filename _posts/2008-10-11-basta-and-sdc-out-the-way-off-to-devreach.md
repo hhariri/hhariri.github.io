@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: BASTA! and SDC out the way, off to DevReach
 categories: []

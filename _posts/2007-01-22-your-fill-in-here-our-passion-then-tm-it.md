@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Your [Fill in here], Our Passion - Then TM it!
 categories: []

@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Dynamic types and ASP.NET MVC
 categories: []

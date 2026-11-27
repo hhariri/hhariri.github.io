@@ -39,3 +39,7 @@ validation-report.json
 
 # Folders to ignore
 node_modules
+
+# Local Jekyll preview (bundle install --path vendor/bundle)
+vendor
+.bundle

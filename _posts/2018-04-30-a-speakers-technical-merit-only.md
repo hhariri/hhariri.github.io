@@ -54,7 +54,6 @@ As I said recently, as developers and professionals in IT, we have a role in sha
 
 <br/>
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">If you agree that developers and IT in general have a strong role in shaping the future, and you also agree that a person of a specific gender, ethnicity, race or disability has a different experience of the world, then you&#39;ll see why not having a diversity in IT is a problem.</p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/979590936517849088?ref_src=twsrc%5Etfw">March 30, 2018</a></blockquote>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
   
   

@@ -1,0 +1,50 @@
+---
+layout: default
+permalink: /
+title: "Writing"
+description: "Hadi Hariri's writing: opinions from thirty-odd years in software, on how companies are run and what AI is changing about work."
+jsonld: writing
+---
+{%- assign writing = site.posts | where_exp: "p", "p.archived != true" %}
+<main class="wrap">
+  <div class="intro-head">
+    <span class="eyebrow">Writing</span>
+    <h1>Thirty-odd years in software leaves you with a lot of opinions.</h1>
+    <p>Some of them even hold up. This is where I put them. You can follow along by <a href="/feed.xml">RSS</a>.</p>
+  </div>
+
+  <section class="writing-sec">
+    {%- if writing.size > 0 %}
+    <div class="post-list">
+      {%- for post in writing %}
+      <article class="post-row{% if forloop.first %} latest{% endif %}">
+        <time class="m" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+        <div>
+          {%- if forloop.first %}<span class="eyebrow">Latest</span>{% endif %}
+          <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+          {%- if post.description %}<p>{{ post.description }}</p>{% endif %}
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- else %}
+    <p class="empty">Nothing here yet.</p>
+    {%- endif %}
+  </section>
+
+  <section class="writing-sec">
+    <h2 class="sec-label">From the archive</h2>
+    <div class="post-list compact">
+      {%- for url in site.data.archive_picks %}
+      {%- assign post = site.posts | where: "url", url | first %}
+      {%- if post %}
+      <article class="post-row">
+        <time class="m" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y" }}</time>
+        <div><h2><a href="{{ post.url }}">{{ post.title }}</a></h2></div>
+      </article>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    <p class="more"><a class="link" href="/posts/">Everything from 2005 to 2022</a></p>
+  </section>
+</main>

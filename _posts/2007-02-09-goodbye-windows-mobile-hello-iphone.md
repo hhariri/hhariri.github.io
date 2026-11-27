@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Goodbye Windows Mobile, Hello iPhone
 categories: []

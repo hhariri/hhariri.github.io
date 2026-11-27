@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Don't always take what you're offered
 categories: []

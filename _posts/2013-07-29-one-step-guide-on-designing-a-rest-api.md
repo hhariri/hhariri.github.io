@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: One Step Guide On Designing a REST API
 categories:

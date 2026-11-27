@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: 'Second part of ASP.NET MVC on VAN Hispano: Same time, Same Place'
 categories: []

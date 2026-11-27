@@ -173,7 +173,6 @@ sudo led
 Where to go from here?
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr"><a href="https://twitter.com/hhariri">@hhariri</a> Next the moon</p>&mdash; Daneel3001 (@Daneel3001) <a href="https://twitter.com/Daneel3001/status/868872209300951040">May 28, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
 <br/>

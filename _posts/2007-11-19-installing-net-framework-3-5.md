@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Installing .NET Framework 3.5
 categories: []

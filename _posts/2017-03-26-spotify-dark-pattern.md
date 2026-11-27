@@ -40,7 +40,6 @@ not sharing the music I listen to?
 I asked Spotify just this the other day on Twitter
 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Why <a href="https://twitter.com/Spotify">@Spotify</a> do you make me do this every time? I&#39;m paying you a monthly fee. Respect my privacy. <a href="https://t.co/9XeA7zjvER">pic.twitter.com/9XeA7zjvER</a></p>&mdash; Hadi Hariri (@hhariri) <a href="https://twitter.com/hhariri/status/845565119492952065">March 25, 2017</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 <br/>
 and their response was to vote for a [user request](https://community.spotify.com/t5/Live-Ideas/Let-me-activate-private-session-indefinitely/idi-p/1042929) that's been around for a few years.

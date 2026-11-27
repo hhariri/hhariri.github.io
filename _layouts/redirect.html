@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<link rel="canonical" href="{{ site.url }}{{ page.redirect_to }}">
+<meta http-equiv="refresh" content="0; url={{ page.redirect_to }}">
+<meta name="robots" content="noindex">
+<script>location.replace("{{ page.redirect_to }}");</script>
+</head>
+<body>
+<p>This page has moved. <a href="{{ page.redirect_to }}">Continue to the new page</a>.</p>
+</body>
+</html>

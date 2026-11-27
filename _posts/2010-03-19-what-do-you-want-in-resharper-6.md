@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: What do you want in ReSharper 6?
 categories: []

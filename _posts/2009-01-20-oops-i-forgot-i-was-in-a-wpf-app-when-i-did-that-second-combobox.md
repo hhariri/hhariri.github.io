@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Oops, I forgot I was in a WPF app when I did that second ComboBox
 categories: []

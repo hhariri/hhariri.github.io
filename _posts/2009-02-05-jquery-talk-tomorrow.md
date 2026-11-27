@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: jQuery talk tomorrow
 categories: []

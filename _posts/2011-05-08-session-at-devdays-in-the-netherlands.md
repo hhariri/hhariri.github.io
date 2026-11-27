@@ -1,4 +1,5 @@
 ---
+robots: noindex
 layout: post
 title: Session at DevDays in The Netherlands
 categories:
