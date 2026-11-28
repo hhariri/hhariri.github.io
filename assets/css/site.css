@@ -579,3 +579,6 @@ footer{border-top:1px solid var(--rule);margin-top:48px}
 @media (max-width:820px){.nav a:not(.btn){display:inline}}
 @media (max-width:600px){.top .wrap{flex-wrap:wrap;row-gap:12px;padding-block:14px}.nav{width:100%;gap:22px;font-size:15px}.nav .theme-toggle{margin-left:auto}}
 @media (max-width:860px){.about{grid-template-columns:1fr;gap:28px}.about-photo{max-width:220px}.about .bio{font-size:18px}}
+.post-list{border-top:0}
+.post-row{align-items:baseline;border-bottom:0}
+.post-row .m,.post-row.latest .m,.post-list.compact .post-row .m{padding-top:0}
