@@ -1,9 +1,8 @@
 ---
 layout: default
 ---
-<main class="wrap">
-  <article>
-    <header class="post-head">
+<main class="wrap page post-page">
+    <header class="page-head post-head">
       {%- unless page.archived %}<a class="eyebrow" href="/">Writing</a>{% endunless %}
       <h1>{% if page.link %}<a href="{{ page.link }}">{{ page.title }}</a>{% else %}{{ page.title }}{% endif %}</h1>
       <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>{% if page.from_linkedin %} · First posted on LinkedIn, expanded for this site{% endif %}</p>
@@ -14,18 +13,17 @@ layout: default
     <div class="prose">
 {{ content }}
     </div>
-  </article>
   <div class="post-foot">
     {%- if page.archived %}<a href="/posts/">The archive</a>{% else %}<a href="/">All writing</a>{% endif %}
     <a href="/about/">About Hadi Hariri</a>
   </div>
   {%- if page.archived %}{% assign pool = site.related_posts %}{% else %}{% assign pool = site.posts | where_exp: "p", "p.archived != true" | where_exp: "p", "p.url != page.url" %}{% endif %}
   {%- if pool.size > 0 %}
-  <div class="related">
+  <aside class="related side-r">
     <span class="eyebrow">{% if page.archived %}More posts{% else %}More writing{% endif %}</span>
     {%- for post in pool limit:3 %}
     <a href="{{ post.url }}">{{ post.title }}</a>
     {%- endfor %}
-  </div>
+  </aside>
   {%- endif %}
 </main>

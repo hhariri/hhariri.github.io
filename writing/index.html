@@ -6,12 +6,12 @@ description: "Hadi Hariri's writing: opinions from thirty-odd years in software,
 jsonld: writing
 ---
 {%- assign writing = site.posts | where_exp: "p", "p.archived != true" %}
-<main class="wrap">
-  <div class="intro-head">
+<main class="wrap page">
+  <header class="page-head">
     <span class="eyebrow">Writing</span>
     <h1>Thirty-odd years in software leaves you with a lot of opinions.</h1>
     <p>Some of them even hold up. This is where I put them. You can follow along by <a href="/feed.xml">RSS</a>.</p>
-  </div>
+  </header>
 
   <section class="writing-sec">
     {%- if writing.size > 0 %}

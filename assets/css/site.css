@@ -582,3 +582,59 @@ footer{border-top:1px solid var(--rule);margin-top:48px}
 .post-list{border-top:0}
 .post-row{align-items:baseline;border-bottom:0}
 .post-row .m,.post-row.latest .m,.post-list.compact .post-row .m{padding-top:0}
+
+:root,:root[data-theme="light"],:root[data-theme="dark"]{--read:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;--sans:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif}
+.page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,680px) minmax(0,1fr);column-gap:48px;align-items:start}
+.page > *{grid-column:2;min-width:0}
+.page > section{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:start;padding-block:0 56px}
+.page > section > *{grid-column:2;min-width:0}
+.page .side-l{grid-column:1;justify-self:end;text-align:right}
+.page .side-r{grid-column:3}
+.page-head{padding-block:96px 56px}
+.page-head .eyebrow{display:block;margin-bottom:20px;color:var(--accent);text-decoration:none}
+.page-head h1{font-size:clamp(36px,4.6vw,56px);line-height:1.08;font-weight:500;letter-spacing:-0.02em}
+.page-head p{margin-top:22px;font-size:20px;line-height:1.55;color:var(--ink-2)}
+.page-head p a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:4px}
+.page-head .post-meta{font-size:15px;color:var(--muted)}
+.page-head p.langs{margin-top:10px;font-size:16px}
+.page .sec-label,.page .lib h2.sec-label{font-family:var(--sans);font-size:15px;font-weight:600;color:var(--accent);margin:0 0 16px;letter-spacing:0}
+.page .lib h2.sec-label::after{content:none}
+.page > section.lib{border-top:0;padding-block:0 56px}
+.page .post-list{grid-column:1/-1;display:grid;grid-template-columns:subgrid;max-width:none}
+.page .post-row{grid-column:1/-1;display:grid;grid-template-columns:subgrid;column-gap:48px;align-items:baseline}
+.page .post-row .m{grid-column:1;justify-self:end;text-align:right}
+.page .post-row > div{grid-column:2;min-width:0}
+.page .lib-list{border-top:0;max-width:none}
+.page .lib-item{border-bottom:0;padding-block:14px}
+.margin-note{font-size:15px;line-height:1.5;color:var(--muted);align-self:start}
+.margin-note p+p{margin-top:12px}
+.margin-note .eyebrow{display:block;margin-bottom:10px}
+.margin-note a{color:var(--ink-2);text-decoration-color:var(--accent);text-underline-offset:3px}
+.margin-note a:hover{color:var(--ink)}
+.page > section .margin-note{grid-row:2;padding-top:14px}
+.about-page .about-photo{margin:6px 0 0;width:100%;max-width:180px}
+.about-page .about-photo img{display:block;width:100%;height:auto}
+.about-page .bio{display:grid;gap:18px;font-family:var(--read);font-size:18px;line-height:1.7;color:var(--ink);padding-bottom:72px}
+.about-page .bio a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:4px}
+.about-page .side-l,.about-page .side-r{grid-row:2}
+.post-page .post-head{padding-bottom:40px}
+.post-page .prose{max-width:none;font-family:var(--read);font-size:18px;line-height:1.75;color:var(--ink)}
+.post-page .prose h2,.post-page .prose h3{font-family:var(--serif)}
+.post-page .prose blockquote{font-family:var(--serif)}
+.post-page .post-foot{max-width:none}
+.post-page .related{grid-row:2 / span 3;align-self:start;position:sticky;top:110px;max-width:none;padding:6px 0 0}
+.post-page .related a{border-bottom:0;padding-block:6px;font-size:17px;line-height:1.35}
+.post-page .related a:hover{color:var(--accent);text-decoration:none}
+.post-page .archived-note{grid-column:2}
+.page .legal{max-width:none}
+.post-row p,.lib-item p,.page-head p{font-family:var(--read)}
+@media (max-width:1100px){
+  .page{grid-template-columns:minmax(0,1fr);max-width:720px;margin-inline:auto}
+  .page > *,.page > section > *,.page .side-l,.page .side-r,.page .post-list,.page .post-row,.page .post-row .m,.page .post-row > div{grid-column:1;grid-row:auto;justify-self:stretch;text-align:left}
+  .page .post-row{gap:4px}
+  .page > section .margin-note,.post-page .related{position:static;padding-top:24px}
+  .about-page .about-photo{max-width:200px;margin-bottom:24px}
+  .about-page .bio{padding-bottom:24px}
+  .about-page .margin-note{padding-bottom:56px}
+  .page-head{padding-block:64px 40px}
+}
