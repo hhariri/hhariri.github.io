@@ -1,6 +1,7 @@
 ---
 title: "A TL;DR can't inspire you"
 description: "Summaries strip out the part that moves people. That matters a lot more when you lead them."
+card: /images/cards/a-tldr-cant-inspire-you.jpg
 ---
 
 I shared a link to a video the other day with some folks. The first reaction was "tl;dw".
